@@ -1,0 +1,6 @@
+{
+  "name": "CSL eFootball League",
+  "description": "Premium eFootball tournament management hub featuring a 12-player red-and-white grid, group standings, interactive orthogonal tournament bracket, match result automation, and an Admin-controlled image management system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

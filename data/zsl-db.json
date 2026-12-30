@@ -1,0 +1,482 @@
+{
+  "seasonTitle": "CSL eFootball League",
+  "seasonSubtitle": "Season 01 · 12 Contenders · 3 Groups · One Champion",
+  "players": [
+    {
+      "id": "p-01",
+      "code": "csl1",
+      "name": "swalihpk",
+      "groupId": "A",
+      "seed": 1,
+      "photoUrl": "/src/assets/images/player_avatar_one_1798630388667.jpg",
+      "tagline": "super"
+    },
+    {
+      "id": "p-02",
+      "code": "CSL-02",
+      "name": "shazad",
+      "groupId": "A",
+      "seed": 2,
+      "photoUrl": "/src/assets/images/player_avatar_two_1798630389076.jpg",
+      "tagline": ""
+    },
+    {
+      "id": "p-03",
+      "code": "CSL-03",
+      "name": "Arjun Nair",
+      "groupId": "A",
+      "seed": 3,
+      "photoUrl": "/src/assets/images/player_avatar_three_1798630389271.jpg",
+      "tagline": "Dead-ball & crossing specialist"
+    },
+    {
+      "id": "p-04",
+      "code": "CSL-04",
+      "name": "Zaid Al-Fayed",
+      "groupId": "A",
+      "seed": 4,
+      "photoUrl": "/src/assets/images/player_avatar_four_1798630388280.jpg",
+      "tagline": "Quick-passing midfield engine"
+    },
+    {
+      "id": "p-05",
+      "code": "CSL-05",
+      "name": "Nabil Haddad",
+      "groupId": "B",
+      "seed": 1,
+      "photoUrl": null,
+      "tagline": "Wing play & cut-back finisher"
+    },
+    {
+      "id": "p-06",
+      "code": "CSL-06",
+      "name": "Devon Brooks",
+      "groupId": "B",
+      "seed": 2,
+      "photoUrl": null,
+      "tagline": "Solid low-block defender"
+    },
+    {
+      "id": "p-07",
+      "code": "CSL-07",
+      "name": "Kiran Menon",
+      "groupId": "B",
+      "seed": 3,
+      "photoUrl": null,
+      "tagline": "Long-ball transition threat"
+    },
+    {
+      "id": "p-08",
+      "code": "CSL-08",
+      "name": "Faris Rahman",
+      "groupId": "B",
+      "seed": 4,
+      "photoUrl": null,
+      "tagline": "Sharp one-touch striker"
+    },
+    {
+      "id": "p-09",
+      "code": "CSL-09",
+      "name": "Mateo Silva",
+      "groupId": "C",
+      "seed": 1,
+      "photoUrl": null,
+      "tagline": "Dribbling & skill-move maestro"
+    },
+    {
+      "id": "p-10",
+      "code": "CSL-10",
+      "name": "Imran Qureshi",
+      "groupId": "C",
+      "seed": 2,
+      "photoUrl": null,
+      "tagline": "Balanced box-to-box control"
+    },
+    {
+      "id": "p-11",
+      "code": "CSL-11",
+      "name": "Rohan Desai",
+      "groupId": "C",
+      "seed": 3,
+      "photoUrl": null,
+      "tagline": "Relentless front-line presser"
+    },
+    {
+      "id": "p-12",
+      "code": "CSL-12",
+      "name": "Sami Kareem",
+      "groupId": "C",
+      "seed": 4,
+      "photoUrl": null,
+      "tagline": "Clutch knockout specialist"
+    }
+  ],
+  "groups": [
+    {
+      "id": "A",
+      "name": "Group A",
+      "subtitle": "4 contenders · 2 qualify for knockout stage",
+      "imageUrl": null
+    },
+    {
+      "id": "B",
+      "name": "Group B",
+      "subtitle": "4 contenders · 2 qualify for knockout stage",
+      "imageUrl": null
+    },
+    {
+      "id": "C",
+      "name": "Group C",
+      "subtitle": "4 contenders · 2 qualify for knockout stage",
+      "imageUrl": null
+    }
+  ],
+  "matches": [
+    {
+      "id": "m-a1",
+      "label": "Group A · Match 1",
+      "stage": "group_bracket",
+      "groupId": "A",
+      "bracketSlot": "A-M1",
+      "player1Id": "p-01",
+      "player2Id": "p-02",
+      "score1": null,
+      "score2": null,
+      "penalty1": null,
+      "penalty2": null,
+      "winnerId": null,
+      "date": "2026-01-10",
+      "time": "19:00",
+      "status": "upcoming",
+      "createdAt": "2026-12-30T11:36:48.319Z",
+      "updatedAt": "2026-12-30T11:36:48.319Z"
+    },
+    {
+      "id": "m-a2",
+      "label": "Group A · Match 2",
+      "stage": "group_bracket",
+      "groupId": "A",
+      "bracketSlot": "A-M2",
+      "player1Id": "p-03",
+      "player2Id": "p-04",
+      "score1": null,
+      "score2": null,
+      "penalty1": null,
+      "penalty2": null,
+      "winnerId": null,
+      "date": "2026-01-10",
+      "time": "19:45",
+      "status": "upcoming",
+      "createdAt": "2026-12-30T11:36:48.319Z",
+      "updatedAt": "2026-12-30T11:36:48.319Z"
+    },
+    {
+      "id": "m-b1",
+      "label": "Group B · Match 1",
+      "stage": "group_bracket",
+      "groupId": "B",
+      "bracketSlot": "B-M1",
+      "player1Id": "p-05",
+      "player2Id": "p-06",
+      "score1": null,
+      "score2": null,
+      "penalty1": null,
+      "penalty2": null,
+      "winnerId": null,
+      "date": "2026-01-10",
+      "time": "20:30",
+      "status": "upcoming",
+      "createdAt": "2026-12-30T11:36:48.319Z",
+      "updatedAt": "2026-12-30T11:36:48.319Z"
+    },
+    {
+      "id": "m-b2",
+      "label": "Group B · Match 2",
+      "stage": "group_bracket",
+      "groupId": "B",
+      "bracketSlot": "B-M2",
+      "player1Id": "p-07",
+      "player2Id": "p-08",
+      "score1": null,
+      "score2": null,
+      "penalty1": null,
+      "penalty2": null,
+      "winnerId": null,
+      "date": "2026-01-10",
+      "time": "21:15",
+      "status": "upcoming",
+      "createdAt": "2026-12-30T11:36:48.319Z",
+      "updatedAt": "2026-12-30T11:36:48.319Z"
+    },
+    {
+      "id": "m-c1",
+      "label": "Group C · Match 1",
+      "stage": "group_bracket",
+      "groupId": "C",
+      "bracketSlot": "C-M1",
+      "player1Id": "p-09",
+      "player2Id": "p-10",
+      "score1": null,
+      "score2": null,
+      "penalty1": null,
+      "penalty2": null,
+      "winnerId": null,
+      "date": "2026-01-11",
+      "time": "19:00",
+      "status": "upcoming",
+      "createdAt": "2026-12-30T11:36:48.319Z",
+      "updatedAt": "2026-12-30T11:36:48.319Z"
+    },
+    {
+      "id": "m-c2",
+      "label": "Group C · Match 2",
+      "stage": "group_bracket",
+      "groupId": "C",
+      "bracketSlot": "C-M2",
+      "player1Id": "p-11",
+      "player2Id": "p-12",
+      "score1": null,
+      "score2": null,
+      "penalty1": null,
+      "penalty2": null,
+      "winnerId": null,
+      "date": "2026-01-11",
+      "time": "19:45",
+      "status": "upcoming",
+      "createdAt": "2026-12-30T11:36:48.319Z",
+      "updatedAt": "2026-12-30T11:36:48.319Z"
+    },
+    {
+      "id": "m-pi1",
+      "label": "Knockout Play-In 1",
+      "stage": "play_in",
+      "groupId": null,
+      "bracketSlot": "PI-1",
+      "player1Id": null,
+      "player2Id": null,
+      "player1Source": "A-M2",
+      "player2Source": "B-M1",
+      "score1": null,
+      "score2": null,
+      "penalty1": null,
+      "penalty2": null,
+      "winnerId": null,
+      "date": "2026-01-12",
+      "time": "19:00",
+      "status": "upcoming",
+      "createdAt": "2026-12-30T11:36:48.319Z",
+      "updatedAt": "2026-12-30T11:36:48.319Z"
+    },
+    {
+      "id": "m-pi2",
+      "label": "Knockout Play-In 2",
+      "stage": "play_in",
+      "groupId": null,
+      "bracketSlot": "PI-2",
+      "player1Id": null,
+      "player2Id": null,
+      "player1Source": "B-M2",
+      "player2Source": "C-M1",
+      "score1": null,
+      "score2": null,
+      "penalty1": null,
+      "penalty2": null,
+      "winnerId": null,
+      "date": "2026-01-12",
+      "time": "19:45",
+      "status": "upcoming",
+      "createdAt": "2026-12-30T11:36:48.319Z",
+      "updatedAt": "2026-12-30T11:36:48.319Z"
+    },
+    {
+      "id": "m-sf1",
+      "label": "Semifinal 1",
+      "stage": "semifinal",
+      "groupId": null,
+      "bracketSlot": "SF-1",
+      "player1Id": null,
+      "player2Id": null,
+      "player1Source": "A-M1",
+      "player2Source": "PI-1",
+      "score1": null,
+      "score2": null,
+      "penalty1": null,
+      "penalty2": null,
+      "winnerId": null,
+      "date": "2026-01-13",
+      "time": "20:00",
+      "status": "upcoming",
+      "createdAt": "2026-12-30T11:36:48.319Z",
+      "updatedAt": "2026-12-30T11:36:48.319Z"
+    },
+    {
+      "id": "m-sf2",
+      "label": "Semifinal 2",
+      "stage": "semifinal",
+      "groupId": null,
+      "bracketSlot": "SF-2",
+      "player1Id": null,
+      "player2Id": null,
+      "player1Source": "PI-2",
+      "player2Source": "C-M2",
+      "score1": null,
+      "score2": null,
+      "penalty1": null,
+      "penalty2": null,
+      "winnerId": null,
+      "date": "2026-01-13",
+      "time": "20:45",
+      "status": "upcoming",
+      "createdAt": "2026-12-30T11:36:48.319Z",
+      "updatedAt": "2026-12-30T11:36:48.319Z"
+    },
+    {
+      "id": "m-final",
+      "label": "Grand Final",
+      "stage": "final",
+      "groupId": null,
+      "bracketSlot": "FINAL",
+      "player1Id": null,
+      "player2Id": null,
+      "player1Source": "SF-1",
+      "player2Source": "SF-2",
+      "score1": null,
+      "score2": null,
+      "penalty1": null,
+      "penalty2": null,
+      "winnerId": null,
+      "date": "2026-01-14",
+      "time": "21:00",
+      "status": "upcoming",
+      "createdAt": "2026-12-30T11:36:48.319Z",
+      "updatedAt": "2026-12-30T11:36:48.319Z"
+    }
+  ],
+  "manualBracket": {
+    "slots": {
+      "g-A-1": "p-01",
+      "g-A-2": "p-02",
+      "g-A-3": "p-03",
+      "g-A-4": "p-04",
+      "g-B-1": "p-05",
+      "g-B-2": "p-06",
+      "g-B-3": "p-07",
+      "g-B-4": "p-08",
+      "g-C-1": "p-09",
+      "g-C-2": "p-10",
+      "g-C-3": "p-11",
+      "g-C-4": "p-12",
+      "q-A-1": "p-01",
+      "q-A-2": "p-11",
+      "q-B-1": null,
+      "q-B-2": null,
+      "q-C-1": null,
+      "q-C-2": null,
+      "sf-1": null,
+      "sf-2": null,
+      "sf-3": null,
+      "f-1": null,
+      "f-2": null,
+      "champ": null
+    },
+    "matches": {
+      "sf-1": {
+        "key": "sf-1",
+        "label": "Semifinal 1",
+        "score1": null,
+        "score2": null,
+        "date": "2026-01-12",
+        "time": "19:00",
+        "winnerId": null,
+        "notes": "",
+        "updatedAt": null
+      },
+      "sf-2": {
+        "key": "sf-2",
+        "label": "Semifinal 2",
+        "score1": null,
+        "score2": null,
+        "date": "2026-01-12",
+        "time": "19:45",
+        "winnerId": null,
+        "notes": "",
+        "updatedAt": null
+      },
+      "sf-3": {
+        "key": "sf-3",
+        "label": "Semifinal 3",
+        "score1": null,
+        "score2": null,
+        "date": "2026-01-12",
+        "time": "20:30",
+        "winnerId": null,
+        "notes": "",
+        "updatedAt": null
+      },
+      "final": {
+        "key": "final",
+        "label": "Grand Final",
+        "score1": null,
+        "score2": null,
+        "date": "2026-01-14",
+        "time": "21:00",
+        "winnerId": null,
+        "notes": "",
+        "updatedAt": null
+      }
+    },
+    "updatedAt": "2026-12-30T11:55:28.186Z"
+  },
+  "siteImages": {
+    "logo": {
+      "url": "/assets/aistudio/ef87d87c-b0d0-42e5-8cb0-05188a135c1b_37024534.png",
+      "updatedAt": "2026-12-30T11:58:00.000Z"
+    },
+    "banner": {
+      "url": "/src/assets/images/zsl_hero_banner_1798630388000.jpg",
+      "updatedAt": "2026-12-30T11:36:48.319Z"
+    },
+    "heroBackground": {
+      "url": "/src/assets/images/zsl_hero_banner_1798630388000.jpg",
+      "updatedAt": "2026-12-30T11:36:48.319Z"
+    },
+    "groupA": {
+      "url": null,
+      "updatedAt": null
+    },
+    "groupB": {
+      "url": null,
+      "updatedAt": null
+    },
+    "groupC": {
+      "url": null,
+      "updatedAt": null
+    },
+    "promo": {
+      "url": "/src/assets/images/zsl_hero_banner_1798630388000.jpg",
+      "updatedAt": "2026-12-30T11:36:48.319Z"
+    },
+    "matchBanner": {
+      "url": "/src/assets/images/zsl_hero_banner_1798630388000.jpg",
+      "updatedAt": "2026-12-30T11:36:48.319Z"
+    },
+    "winnerImage": {
+      "url": null,
+      "updatedAt": null
+    },
+    "championImage": {
+      "url": "/src/assets/images/zsl_hero_banner_1798630388000.jpg",
+      "updatedAt": "2026-12-30T11:36:48.319Z"
+    },
+    "trophy": {
+      "url": "/src/assets/images/zsl_trophy_showcase_1798630388439.jpg",
+      "updatedAt": "2026-12-30T11:36:48.319Z"
+    }
+  },
+  "adminCredential": {
+    "salt": "c91290decdbcf9988d9f63543c56afe6",
+    "hash": "9d9286e62ff7ab201829383482b58ed2b67ae721a51c850cc6126eff4154a8d48c39670ea5692f667e7ff08e3bf13f0a4566a17aa569c01039410346d23c7e2d",
+    "createdAt": "2026-12-30T11:39:17.291Z"
+  },
+  "updatedAt": "2026-12-30T11:57:07.954Z"
+}
